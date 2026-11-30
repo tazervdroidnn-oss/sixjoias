@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Six Joias | Terços masculinos em moeda antiga</title>
 <meta name="description" content="Terços masculinos em moeda antiga com medalha dourada, contas em cinco cores e pingentes com significado. Mais de 3.000 peças entregues, com garantia e envio para todo o Brasil.">
-<meta name="theme-color" content="#fbf8f2">
+<meta name="theme-color" content="#070707">
 <meta property="og:title" content="Six Joias | Sua fé merece brilhar">
 <meta property="og:description" content="Terços masculinos em moeda antiga. Peça pelo WhatsApp.">
 <meta property="og:image" content="assets/pecas/09.jpg">
@@ -65,13 +65,13 @@ section{scroll-margin-top:120px}
 .shine{background:linear-gradient(100deg,currentColor 0 44%,#c9a045 47%,#fff3cf 50%,#c9a045 53%,currentColor 56% 100%);background-size:260% 100%;background-position:120% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:sheen 7s ease-in-out infinite;animation-delay:var(--d,0s)}
 .btn-gold::after,.btn-line::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.85) 50%,transparent 60%);background-size:260% 100%;background-position:120% 0;animation:sheen 6s ease-in-out infinite;animation-delay:var(--d,0s);pointer-events:none}
 .btn-line::after{background-image:linear-gradient(110deg,transparent 40%,rgba(230,200,119,.45) 50%,transparent 60%)}
-#intro{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:radial-gradient(120% 90% at 50% 40%,#fffdf8,#f3ecde);animation:introOut .01s 4.5s forwards}
+#intro{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:radial-gradient(90% 70% at 50% 40%,#161616,#030303);animation:introOut .01s 4.5s forwards}
 #intro .in{display:grid;justify-items:center;gap:20px;perspective:900px}
 #intro svg{width:100%;height:100%;display:block}
-#intro .wm{font:700 clamp(1.4rem,4.4vw,2.2rem)/1 var(--serif);letter-spacing:.4em;margin-right:-.4em;background:linear-gradient(100deg,#15120e 0 42%,#c9a045 47%,#fff3cf 50%,#c9a045 53%,#15120e 58% 100%);background-size:300% 100%;background-position:110% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+#intro .wm{font:700 clamp(1.4rem,4.4vw,2.2rem)/1 var(--serif);letter-spacing:.4em;margin-right:-.4em;background:linear-gradient(100deg,#d4a94c 0 42%,#f1d991 47%,#fffbe9 50%,#f1d991 53%,#d4a94c 58% 100%);background-size:300% 100%;background-position:110% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 #intro .glint{position:absolute;inset:0;border-radius:50%;background:linear-gradient(115deg,transparent 42%,rgba(255,246,216,.95) 50%,transparent 58%);background-size:300% 100%;background-position:120% 0;mix-blend-mode:screen;pointer-events:none}
 #intro .coin{position:relative;width:min(34vw,150px);aspect-ratio:1;border-radius:50%;overflow:hidden}
-#intro .sub{font-size:.66rem;font-weight:600;letter-spacing:.6em;margin-right:-.6em;color:var(--g3)}
+#intro .sub{font-size:.66rem;font-weight:600;letter-spacing:.6em;margin-right:-.6em;color:#9a9a9a}
 #intro .bar{width:160px;height:1px;background:var(--gold-line)}
 @keyframes introOut{to{visibility:hidden;opacity:0}}
 
@@ -100,58 +100,61 @@ header .brand small::before{background:var(--g2)}
 @media (max-width:980px){.menu{display:none}}
 @media (max-width:560px){.nav{height:68px}.brand svg{width:40px;height:40px}.medal{width:48px;height:48px}.medal .coin3d{inset:5px}header .brand b{font-size:1.22rem;letter-spacing:.16em}.brand small{font-size:.54rem;letter-spacing:.34em}header .brand small{letter-spacing:.4em}.nav .btn{width:46px;padding:0}.nav .btn span{display:none}}
 
-/* ---------- hero ---------- */
-.hero{position:relative;padding:clamp(28px,4vw,56px) 0 clamp(48px,6vw,88px);overflow:hidden;background:radial-gradient(60% 70% at 78% 40%,#fff 0%,rgba(255,255,255,0) 70%),radial-gradient(50% 60% at 10% 20%,#fffdf9,rgba(255,255,255,0) 70%)}
-.swoosh{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.swoosh path{fill:none;stroke:url(#sw);stroke-linecap:round}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.08fr;gap:clamp(28px,4vw,64px);align-items:center}
-.hero h1{font-size:clamp(3.1rem,7.2vw,7rem);margin-bottom:28px}
-.hero h1 .ln{display:block;padding-bottom:.04em}
-.hero h1 .gold{display:inline-block;filter:drop-shadow(0 6px 14px rgba(160,120,40,.18))}
-.uline{width:min(260px,60%);height:2px;background:var(--gold-line);margin:0 0 30px;transform-origin:left}
-.lead{font-size:clamp(1.02rem,1.35vw,1.2rem);color:#3d372f;max-width:540px;margin-bottom:38px}
-.lead b{color:var(--ink);font-weight:700}
-.ctas{display:flex;gap:16px;flex-wrap:wrap}
-.stats{display:flex;align-items:stretch;margin-top:48px;padding-top:30px;max-width:560px;position:relative}
-.stats::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,#c9a045,#e6c877 50%,rgba(201,160,69,.15))}
-.stats div{flex:1;text-align:center;padding:0 10px}
-.stats div+div{border-left:1px solid #d9bf80}
-.stats b{display:block;font:700 clamp(1.8rem,3.2vw,2.8rem)/1 var(--serif);font-variant-numeric:lining-nums tabular-nums;margin-bottom:10px}
-.stats span{font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+/* ---------- hero: palco de estúdio com carrossel 3D ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#141414 0%,#070707 55%,#030303 100%);color:#fff;padding:clamp(18px,3vh,40px) 0 clamp(26px,4vh,48px);min-height:calc(100svh - 84px);display:flex;align-items:center;--sw:clamp(176px,min(22vw,32vh),320px)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.spot{position:absolute;inset:0;z-index:-3;pointer-events:none}
+.spot::before{content:"";position:absolute;left:50%;top:-6%;width:min(1000px,130vw);height:92%;transform:translateX(-50%);background:linear-gradient(180deg,rgba(255,242,214,.16),rgba(255,242,214,.03) 70%,transparent);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%);filter:blur(34px)}
+.spot::after{content:"";position:absolute;left:50%;bottom:0;width:140vw;height:45%;transform:translateX(-50%);background:radial-gradient(50% 60% at 50% 0%,rgba(212,169,76,.13),transparent 70%),linear-gradient(transparent,rgba(0,0,0,.6))}
+.dust{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+.hero .wrap{position:relative;width:100%;display:flex;flex-direction:column;align-items:center;text-align:center}
+.kick{display:flex;align-items:center;gap:14px;font-size:.66rem;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:#bdbdbd;margin-bottom:12px}
+.kick span{width:34px;height:1px;background:var(--gold-line)}
+.hero h1{font-size:clamp(2rem,4.4vw,4rem);line-height:1;color:#fff;text-wrap:balance}
+.hero h1 .gold{display:inline-block;padding-bottom:.06em}
 
-.stage{position:relative;height:clamp(500px,46vw,700px);perspective:1400px;transform-style:preserve-3d}
-.stage .fr{position:absolute;--rr:44px;cursor:pointer;border:0;transform-style:preserve-3d}
-.stage .fr img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
-.stage .fr .in::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.22),transparent 38%);pointer-events:none}
-.stage .f1{left:22%;width:54%;top:4%;height:85.5%;z-index:3;box-shadow:0 40px 60px -30px rgba(60,40,10,.55);cursor:default}
-.stage .f2,.stage .f3{width:29%;height:52%;top:24%;z-index:2;box-shadow:0 30px 44px -26px rgba(60,40,10,.45)}
-.stage .f2{left:3%}.stage .f3{right:1%}
-.stage .f2 .in::before,.stage .f3 .in::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(251,248,242,.12);transition:background .4s}
-.stage .f2:hover .in::before,.stage .f3:hover .in::before{background:transparent}
-.ped{position:absolute;left:12%;width:80%;bottom:0;z-index:4;pointer-events:none}
-.ped svg{width:100%;height:auto;display:block;overflow:visible}
-.badge{position:absolute;z-index:6;display:flex;align-items:center;gap:16px;padding:14px 22px 14px 16px;border-radius:22px;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);--rr:22px;box-shadow:0 18px 34px -18px rgba(80,60,20,.45)}
-.badge::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--ang),#d9bf80,#fffbe9 10%,#c9a045 25%,#e9d6a1 50%,#b8892c 75%,#d9bf80);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 5s linear infinite}
-.badge svg{width:40px;height:40px;flex:none}
-.badge .sep{width:1px;align-self:stretch;background:#d9bf80}
-.badge b{display:block;font:700 1.45rem/1 var(--serif)}
-.badge span{display:block;margin-top:4px;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.badge.b1{left:-2%;top:12%}.badge.b2{right:-1%;bottom:12%}
-@media (max-width:1180px){.badge.b1{left:0}.badge.b2{right:0}}
-@media (max-width:960px){
-  .hero .wrap{grid-template-columns:1fr}
-  .stage{height:clamp(440px,108vw,620px);max-width:640px;width:100%;margin:8px auto 0}
-}
-@media (max-width:560px){
-  .hero h1{margin-bottom:20px}.uline{margin-bottom:22px}
-  .ctas .btn{flex:1 1 100%;height:54px}
-  .stats{margin-top:36px;padding-top:24px}
-  .stats span{font-size:.56rem;letter-spacing:.12em}
-  .stage .fr{--rr:30px}
-  .badge{gap:10px;padding:10px 14px 10px 10px;border-radius:16px}
-  .badge svg{width:30px;height:30px}.badge b{font-size:1.05rem}.badge span{font-size:.54rem}
-  .badge.b1{top:6%}.badge.b2{bottom:10%}
-  .stage .f1{height:87%}
+.car{position:relative;width:100%;height:calc(var(--sw)*1.25 + clamp(48px,7vh,80px));margin-top:clamp(18px,3.4vh,38px);perspective:1500px;perspective-origin:50% 40%;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;outline:0}
+.car:active{cursor:grabbing}
+.car:focus-visible .sl.on .fr{box-shadow:0 0 0 2px var(--g2),0 50px 70px -34px #000}
+.cam,.car-3d{position:absolute;inset:0;transform-style:preserve-3d}
+.sl{position:absolute;left:50%;top:0;width:var(--sw);aspect-ratio:4/5;margin-left:calc(var(--sw)/-2);border:0;padding:0;background:none;color:inherit;cursor:pointer;transform-style:preserve-3d;will-change:transform,opacity;-webkit-tap-highlight-color:transparent}
+.sl .fr{position:absolute;inset:0;border-radius:22px;overflow:hidden;background:#111;box-shadow:0 50px 70px -34px #000,0 20px 40px -20px rgba(0,0,0,.8)}
+.sl img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.sl .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(128deg,rgba(255,255,255,.16),transparent 32%),linear-gradient(115deg,transparent 38%,rgba(255,244,214,.38) 50%,transparent 62%);background-size:100% 100%,260% 100%;background-position:0 0,130% 0;mix-blend-mode:screen;pointer-events:none;transition:background-position 1.4s var(--ease)}
+.sl.on .fr::after{background-position:0 0,-30% 0}
+.sl .sh{position:absolute;inset:0;border-radius:22px;background:#040404;opacity:var(--o,0);pointer-events:none}
+.sl .rf{position:absolute;left:0;right:0;top:calc(100% + 6px);height:34%;border-radius:22px;overflow:hidden;transform:scaleY(-1);opacity:.22;pointer-events:none;-webkit-mask:linear-gradient(to bottom,transparent 15%,#000 100%);mask:linear-gradient(to bottom,transparent 15%,#000 100%)}
+.sl .rf img{position:absolute;left:0;bottom:0;height:auto;aspect-ratio:4/5}
+.halo{position:absolute;left:50%;top:calc(var(--sw)*1.25 - 30px);width:calc(var(--sw)*2.6);height:110px;transform:translateX(-50%);background:radial-gradient(50% 50% at 50% 40%,rgba(241,217,145,.28),rgba(212,169,76,.08) 55%,transparent 75%);filter:blur(6px);pointer-events:none}
+
+.info{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:center;gap:14px;width:min(620px,100%);margin-top:clamp(2px,1vh,10px)}
+.nav-b{width:52px;height:52px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;color:#fff;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);transition:background .3s,box-shadow .3s,transform .3s}
+.nav-b:hover{background:rgba(212,169,76,.16);box-shadow:inset 0 0 0 1px rgba(212,169,76,.6)}
+.nav-b:active{transform:scale(.94)}
+.nav-b svg{width:20px;height:20px}
+.info-t{min-height:86px;display:flex;flex-direction:column;justify-content:center}
+.info-k{font-size:.64rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--g2)}
+.info h2{font:700 clamp(1.15rem,2.2vw,1.6rem)/1.2 var(--sans);margin:8px 0 6px}
+.info p{font-size:.84rem;color:#a8a8a8}
+.pips{display:flex;justify-content:center;gap:6px;margin-top:14px}
+.pips button{width:22px;height:3px;border:0;padding:0;border-radius:3px;background:rgba(255,255,255,.18);cursor:pointer;transition:width .4s var(--ease),background .4s}
+.pips button[aria-current="true"]{width:40px;background:var(--g2)}
+.pips button::before{content:"";display:block;height:20px;margin-top:-9px}
+.hctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:clamp(16px,2.6vh,26px)}
+.btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.22)}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:inset 0 0 0 1.5px rgba(212,169,76,.7)}
+.hnote{margin-top:14px;font-size:.78rem;color:#8a8a8a}
+.hnote b{color:#d9d9d9;font-weight:600}
+@media (max-width:700px){
+  .hero{--sw:min(56vw,34svh,250px);min-height:calc(100svh - 68px)}
+  .kick{font-size:.58rem;letter-spacing:.32em;gap:10px;margin-bottom:10px}.kick span{width:22px}
+  .info{grid-template-columns:44px minmax(0,1fr) 44px;gap:8px}
+  .nav-b{width:44px;height:44px}
+  .info-t{min-height:78px}
+  .info p{font-size:.76rem}
+  .hctas{width:100%;gap:10px}
+  .hctas .btn{flex:1 1 100%;height:54px}
+  .hctas .btn-ghost{height:48px}
 }
 
 /* ---------- faixa ---------- */
@@ -186,7 +189,7 @@ header .brand small::before{background:var(--g2)}
 @media (max-width:960px){.sobre .wrap{grid-template-columns:1fr}.photo-duo{order:-1;height:clamp(380px,100vw,520px)}}
 
 /* ---------- vitrine (escura, vitrine de joalheria) ---------- */
-.vitrine{position:relative;isolation:isolate;padding:clamp(64px,7vw,110px) 0 clamp(64px,7vw,110px);background:#070707;color:#fff}
+.vitrine{position:relative;isolation:isolate;padding:clamp(48px,6vw,90px) 0 clamp(64px,7vw,110px);background:#070707;color:#fff}
 .vitrine::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(70% 22% at 50% 0%,rgba(212,169,76,.10),transparent 75%),radial-gradient(60% 25% at 50% 100%,rgba(212,169,76,.06),transparent 75%)}
 .vitrine::after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--gold-line)}
 .vitrine .shead p{color:#a8a8a8}
@@ -232,15 +235,19 @@ input{caret-color:var(--g2)}
 .grid .card.hid{display:none}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 
-.card{--rr:24px;--bw:1px;display:flex;flex-direction:column;background:linear-gradient(160deg,rgba(241,217,145,.55),rgba(255,255,255,.07) 28%,rgba(255,255,255,.05) 70%,rgba(241,217,145,.45));box-shadow:0 24px 40px -30px rgba(0,0,0,.9);transition:transform .5s var(--ease),box-shadow .5s,background .5s}
-.card::before,.clr::before,.step::before{content:none}
-.card:hover{transform:translateY(-4px);background:linear-gradient(160deg,#f3dd9c,#c9a045 35%,#8a6a22 60%,#e8cd82);box-shadow:0 30px 50px -28px rgba(212,169,76,.45)}
-.card>.in{display:flex;flex-direction:column;background:linear-gradient(180deg,#131313 0%,#0c0c0c 100%)}
+/* cards sem borda: foto, nome e ação; entram em 3D ao aparecer */
+.card{position:relative;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#121212,#0b0b0b);box-shadow:0 30px 50px -30px #000;transition:box-shadow .5s,transform .5s var(--ease)}
+.card:hover{box-shadow:0 40px 60px -30px #000,0 0 50px -24px rgba(212,169,76,.45);transform:translateY(-4px)}
+.card>.in{display:flex;flex-direction:column;flex:1}
+.card.rvl{opacity:0;transform:perspective(1000px) translateY(54px) rotateX(-14deg) scale(.96);transform-origin:50% 0}
+.card.rvl.vis{opacity:1;transform:none;transition:opacity .9s var(--ease) var(--rd,0s),transform 1.2s var(--ease) var(--rd,0s),box-shadow .5s}
+.card.rvl.vis:hover{transform:translateY(-4px);transition:transform .5s var(--ease),box-shadow .5s}
+.clr::before,.step::before{content:none}
 .card .ph{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#1a1712;cursor:zoom-in;border:0;padding:0;width:100%}
 .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .card:hover .ph img{transform:scale(1.05)}
 /* base da foto se funde ao card + reflexo dourado que atravessa a foto */
-.card .ph::before{content:"";position:absolute;inset:auto 0 0;height:28%;z-index:1;background:linear-gradient(transparent,#131313);pointer-events:none}
+.card .ph::before{content:"";position:absolute;inset:auto 0 0;height:28%;z-index:1;background:linear-gradient(transparent,#121212);pointer-events:none}
 .card .ph::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(115deg,transparent 36%,rgba(255,240,200,.32) 48%,rgba(255,250,235,.5) 50%,rgba(255,240,200,.32) 52%,transparent 64%);background-size:260% 100%;background-position:130% 0;mix-blend-mode:screen;pointer-events:none;animation:sheen 9s ease-in-out infinite;animation-delay:var(--d,0s)}
 .card:hover .ph::after{animation-duration:1.4s;animation-iteration-count:1}
 .tagc{position:absolute;z-index:2;top:12px;left:12px;display:flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);font-size:.6rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff}
@@ -354,107 +361,59 @@ dialog::backdrop{background:rgba(18,16,12,.7);backdrop-filter:blur(8px)}
 <!-- entrada cinematográfica -->
 <div id="intro" aria-hidden="true">
   <div class="in">
-    <div class="coin" id="introCoin"><svg viewBox="0 0 200 200"><use href="#coin"/></svg><span class="glint"></span></div>
+    <div class="coin" id="introCoin"><svg viewBox="0 0 200 200"><use href="#coinL"/></svg><span class="glint"></span></div>
     <div class="wm">SIX JOIAS</div>
     <div class="bar"></div>
     <div class="sub">MOEDA ANTIGA</div>
   </div>
 </div>
 
-<header id="hdr">
+<header id="hdr" class="dk">
   <div class="wrap nav">
     <a class="brand" href="#topo" aria-label="Six Joias, início"><span class="medal" aria-hidden="true"><span class="coin3d" id="hdrCoin"><svg viewBox="0 0 200 200"><use href="#coinL"/></svg><svg viewBox="0 0 200 200"><use href="#coinL"/></svg></span><span class="glint"></span></span><div><b>SIX JOIAS</b><small>MOEDA ANTIGA</small></div></a>
     <nav class="menu" aria-label="Principal">
-      <a class="shine" style="--d:0s" href="#sobre">A Six</a><a class="shine" style="--d:.25s" href="#vitrine">Vitrine</a><a class="shine" style="--d:.5s" href="#cores">Significados</a><a class="shine" style="--d:.75s" href="#comprar">Como comprar</a>
+      <a class="shine" style="--d:0s" href="#vitrine">Vitrine</a><a class="shine" style="--d:.25s" href="#cores">Significados</a><a class="shine" style="--d:.5s" href="#sobre">A Six</a><a class="shine" style="--d:.75s" href="#comprar">Como comprar</a>
     </nav>
     <a class="btn btn-gold" data-wa="Olá, Six Joias! Vim pelo site e quero ver os terços disponíveis." target="_blank" rel="noopener" aria-label="Comprar no WhatsApp"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
   </div>
 </header>
 
 <main id="topo">
-  <section class="hero">
-    <svg class="swoosh" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d4a94c" stop-opacity="0"/><stop offset=".35" stop-color="#e6c877"/><stop offset=".6" stop-color="#fff3cf"/><stop offset="1" stop-color="#c9a045" stop-opacity="0"/></linearGradient></defs>
-      <path class="sw" d="M560 -40 C 820 40, 1000 120, 1180 40 S 1440 -40, 1520 -10" stroke-width="2"/>
-      <path class="sw" d="M820 120 C 960 30, 1180 10, 1460 60" stroke-width="1.2"/>
-      <path class="sw" d="M1200 380 C 1300 260, 1400 230, 1500 240" stroke-width="2.4"/>
-      <path class="sw" d="M760 900 C 900 760, 1100 700, 1500 760" stroke-width="1.4"/>
-    </svg>
+  <section class="hero" id="destaques" aria-label="Destaques">
+    <div class="spot" aria-hidden="true"></div>
+    <canvas class="dust" id="dust" aria-hidden="true"></canvas>
     <div class="wrap">
-      <div class="copy">
-        <h1 class="serif" id="h1">
-          <span class="ln">Sua fé</span>
-          <span class="ln">merece</span>
-          <span class="ln"><span class="gold">Brilhar.</span></span>
-        </h1>
-        <div class="uline"></div>
-        <p class="lead hi">Terços masculinos em <b>moeda antiga</b>, com medalha dourada, contas na cor que te representa e um pingente que diz aquilo em que você acredita. <b>Com garantia</b> e envio para todo o Brasil.</p>
-        <div class="ctas hi">
-          <a class="btn btn-gold" href="#vitrine">Ver vitrine</a>
-          <a class="btn btn-line" data-wa="Olá, Six Joias! Quero ajuda para escolher o meu terço." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Falar no WhatsApp</a>
-        </div>
-        <div class="stats hi">
-          <div><b class="cnt" data-n="3000" data-pre="+">+3.000</b><span>Peças entregues</span></div>
-          <div><b class="cnt" data-n="18">18</b><span>Modelos</span></div>
-          <div><b class="cnt" data-n="100" data-suf="%">100%</b><span>Moeda antiga</span></div>
-        </div>
+      <p class="kick hi"><span></span>Six Joias · Moeda Antiga<span></span></p>
+      <h1 class="serif" id="h1"><span class="ln">Sua fé merece </span><span class="gold">brilhar.</span></h1>
+
+      <div class="car" id="car" tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Destaques da Six Joias. Use as setas para trocar de peça.">
+        <div class="cam" id="cam"><div class="car-3d" id="car3d"></div></div>
+        <div class="halo" id="halo" aria-hidden="true"></div>
       </div>
 
-      <div class="stage" id="stage">
-        <button class="fr ring f2" type="button" aria-label="Trazer para o centro: Terço Esmeralda Abençoado"><div class="in"><img src="assets/pecas/04.jpg" alt="Terço Esmeralda Abençoado"></div></button>
-        <button class="fr ring f3" type="button" aria-label="Trazer para o centro: Terço Royal Iluminado"><div class="in"><img src="assets/pecas/16.jpg" alt="Terço Royal Iluminado"></div></button>
-        <button class="fr ring f1" type="button" aria-label="Terço Ônix Cruz Clássico em destaque"><div class="in"><img src="assets/pecas/09.jpg" alt="Terço Ônix Cruz Clássico" fetchpriority="high"></div></button>
-        <div class="ped" aria-hidden="true">
-          <svg viewBox="0 0 800 150">
-            <defs>
-              <linearGradient id="mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdfbf7"/><stop offset=".5" stop-color="#efe9df"/><stop offset="1" stop-color="#fbf8f2"/></linearGradient>
-              <linearGradient id="ms" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3eee5"/><stop offset="1" stop-color="#ddd3c2"/></linearGradient>
-              <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6a22"/><stop offset=".3" stop-color="#e6c877"/><stop offset=".5" stop-color="#fff3cf"/><stop offset=".7" stop-color="#d4a94c"/><stop offset="1" stop-color="#8a6a22"/></linearGradient>
-              <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient>
-            </defs>
-            <ellipse cx="400" cy="128" rx="420" ry="26" fill="url(#glow)"/>
-            <path d="M20 40 V92 A380 40 0 0 0 780 92 V40 Z" fill="url(#ms)"/>
-            <path d="M20 92 A380 40 0 0 0 780 92" fill="none" stroke="url(#rim)" stroke-width="4"/>
-            <ellipse cx="400" cy="40" rx="380" ry="40" fill="url(#mt)" stroke="url(#rim)" stroke-width="3"/>
-            <g fill="none" stroke="#c9a045" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round">
-              <path d="M90 36 C 160 20, 210 52, 300 30 S 430 46, 470 22"/>
-              <path d="M520 58 C 580 40, 640 62, 720 40"/>
-              <path d="M200 60 C 260 52, 300 70, 360 58"/>
-              <path d="M60 70 C 120 84, 150 100, 210 104" stroke-opacity=".35"/>
-              <path d="M560 104 C 620 92, 680 112, 740 96" stroke-opacity=".35"/>
-            </g>
-          </svg>
+      <div class="info hi">
+        <button class="nav-b" id="prev" type="button" aria-label="Peça anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <div class="info-t" aria-live="polite">
+          <div class="info-k" id="iK">Destaque 01 / 08</div>
+          <h2 id="iNome">Terço Ônix Cruz Clássico</h2>
+          <p id="iMeta">Contas Ônix · Pingente Cruz · cód. SJ09</p>
         </div>
-        <div class="badge b1"><svg aria-hidden="true"><use href="#laurelCross"/></svg><i class="sep"></i><div><b>100%</b><span>Moeda antiga</span></div></div>
-        <div class="badge b2"><svg aria-hidden="true"><use href="#box"/></svg><i class="sep"></i><div><b>+3.000</b><span>Entregues</span></div></div>
+        <button class="nav-b" id="next" type="button" aria-label="Próxima peça"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
+      <div class="pips hi" id="pips" role="group" aria-label="Escolher destaque"></div>
+      <div class="hctas hi">
+        <a class="btn btn-gold" id="iWa" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>Comprar no WhatsApp</span></a>
+        <a class="btn btn-ghost" href="#vitrine">Ver as 18 peças</a>
+      </div>
+      <p class="hnote hi">Você fala direto com a loja: <b>valor, frete e prazo na hora.</b></p>
     </div>
   </section>
 
   <div class="strip" aria-hidden="true"><div class="tr" id="strip">
-    <span>100% moeda antiga</span><span>+3.000 peças entregues</span><span>Garantia no produto</span><span>Envio para todo o Brasil</span><span>Atendimento humano</span>
-    <span>100% moeda antiga</span><span>+3.000 peças entregues</span><span>Garantia no produto</span><span>Envio para todo o Brasil</span><span>Atendimento humano</span>
+    <span>100% moeda antiga</span><span>+3.000 peças entregues</span><span>Garantia no produto</span><span>Envio para todo o Brasil</span><span>Resposta rápida no WhatsApp</span>
+    <span>100% moeda antiga</span><span>+3.000 peças entregues</span><span>Garantia no produto</span><span>Envio para todo o Brasil</span><span>Resposta rápida no WhatsApp</span>
   </div></div>
 
-  <section class="sobre" id="sobre">
-    <div class="wrap">
-      <div>
-        <h2 class="serif rv">Fé que<br>se <span class="gold">veste.</span></h2>
-        <p class="rv">A Six Joias é de <b>São Gonçalo/RJ</b> e faz terços para quem carrega a fé no peito e quer que ela apareça. Cada peça é em <b>moeda antiga</b>, com a medalha dourada ao centro.</p>
-        <p class="rv">A cor das contas tem sentido, o pingente tem mensagem e a compra é direto com uma pessoa da loja, pelo WhatsApp.</p>
-        <ul class="feats">
-          <li class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/></svg></div><b>100% moeda antiga</b><span>Tom dourado intenso e firme no uso de todo dia.</span></li>
-          <li class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><b>Garantia</b><span>Comprou, está protegido. Condições no atendimento.</span></li>
-          <li class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div><b>Todo o Brasil</b><span>Enviamos de São Gonçalo/RJ para a sua cidade.</span></li>
-          <li class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8M8 13h5"/></svg></div><b>Atendimento humano</b><span>Conversa direta, do primeiro oi até a entrega.</span></li>
-        </ul>
-      </div>
-      <div class="photo-duo">
-        <div class="ring a"><div class="in"><img src="assets/pecas/07.jpg" alt="Terço de contas vermelhas com cruz dourada" loading="lazy"></div></div>
-        <div class="ring b"><div class="in"><img src="assets/pecas/11.jpg" alt="Terço de contas cristal com pingente Fé" loading="lazy"></div></div>
-      </div>
-    </div>
-  </section>
 
   <section class="vitrine" id="vitrine">
     <div class="vwm" aria-hidden="true"><div class="stk"><div class="coin3d" id="wmCoin"><svg viewBox="0 0 200 200"><use href="#coinL"/></svg><svg viewBox="0 0 200 200"><use href="#coinL"/></svg></div></div></div>
@@ -478,6 +437,26 @@ dialog::backdrop{background:rgba(18,16,12,.7);backdrop-filter:blur(8px)}
     <div class="wrap">
       <div class="shead"><div><h2 class="serif rv">Cada cor,<br><span class="gold">um sentido.</span></h2><div class="uline"></div></div><p class="rv">As contas não são só estética. Toque numa cor para ver os terços dela.</p></div>
       <div class="clrs" id="clrs"></div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="wrap">
+      <div>
+        <h2 class="serif rv">Fé que<br>se <span class="gold">veste.</span></h2>
+        <p class="rv">A Six Joias é de <b>São Gonçalo/RJ</b> e faz terços para quem carrega a fé no peito e quer que ela apareça. Cada peça é em <b>moeda antiga</b>, com a medalha dourada ao centro.</p>
+        <p class="rv">A cor das contas tem sentido, o pingente tem mensagem e a compra é direto com uma pessoa da loja, pelo WhatsApp.</p>
+        <ul class="feats">
+          <li class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/></svg></div><b>100% moeda antiga</b><span>Tom dourado intenso e firme no uso de todo dia.</span></li>
+          <li class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><b>Garantia</b><span>Comprou, está protegido. Condições no atendimento.</span></li>
+          <li class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div><b>Todo o Brasil</b><span>Enviamos de São Gonçalo/RJ para a sua cidade.</span></li>
+          <li class="feat rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8M8 13h5"/></svg></div><b>Atendimento humano</b><span>Conversa direta, do primeiro oi até a entrega.</span></li>
+        </ul>
+      </div>
+      <div class="photo-duo">
+        <div class="ring a"><div class="in"><img src="assets/pecas/07.jpg" alt="Terço de contas vermelhas com cruz dourada" loading="lazy"></div></div>
+        <div class="ring b"><div class="in"><img src="assets/pecas/11.jpg" alt="Terço de contas cristal com pingente Fé" loading="lazy"></div></div>
+      </div>
     </div>
   </section>
 
@@ -536,8 +515,6 @@ dialog::backdrop{background:rgba(18,16,12,.7);backdrop-filter:blur(8px)}
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Flip.min.js"></script>
 <script>
 /* ===== CATÁLOGO: edite aqui (foto original em assets/pecas/, miniatura 4:5 em assets/web/) ===== */
 const FONE = '5521977181368';
@@ -588,7 +565,7 @@ const $ = id => document.getElementById(id);
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 
 const card = p => `
-<article class="card ring" data-i="${p.i}" data-s="${norm(p.nome+' '+CORES[p.cor].nome+' '+PING[p.ping].nome)}"><div class="in">
+<article class="card" data-i="${p.i}" data-s="${norm(p.nome+' '+CORES[p.cor].nome+' '+PING[p.ping].nome)}"><div class="in">
   <button class="ph" type="button" aria-label="Ampliar ${p.nome}" style="--d:${(p.i%6)*1.3}s"><img src="assets/web/${p.f}.jpg" alt="${p.nome}" loading="lazy" decoding="async" width="600" height="750"><span class="tagc"><i style="background:${CORES[p.cor].hex}"></i>${CORES[p.cor].nome}</span></button>
   <div class="body">
     <h3>${p.nome}</h3>
@@ -635,10 +612,10 @@ modal.addEventListener('click',e=>{if(e.target===modal) modal.close();});
 
 /* topo ganha linha ao rolar */
 /* e escurece quando passa por cima das seções escuras */
-const hdr=$('hdr'), escuras=[...document.querySelectorAll('.vitrine,.cores,.cta,footer')], tc=document.querySelector('meta[name=theme-color]');
+const hdr=$('hdr'), escuras=[...document.querySelectorAll('.hero,.strip,.vitrine,.cores,.cta,footer')], tc=document.querySelector('meta[name=theme-color]');
 function topo(){hdr.classList.toggle('on',scrollY>20);
-  const y=hdr.offsetHeight/2, dk=escuras.some(s=>{const r=s.getBoundingClientRect(); return r.top<=y&&r.bottom>y;});
-  if(dk!==hdr.classList.contains('dk')){hdr.classList.toggle('dk',dk); tc.content=dk?'#0a0908':'#fbf8f2';}}
+  const y=hdr.offsetHeight, dk=escuras.some(s=>{const r=s.getBoundingClientRect(); return r.top<=y+1&&r.bottom>y;});
+  if(dk!==hdr.classList.contains('dk')){hdr.classList.toggle('dk',dk); tc.content=dk?'#070707':'#fbf8f2';}}
 addEventListener('scroll',topo,{passive:true}); topo();
 
 /* a moeda da marca persegue a rolagem: gira em 3D no topo e ao fundo da vitrine, com suavidade */
@@ -660,101 +637,176 @@ function seguir(){
 }
 addEventListener('scroll',seguir,{passive:true});
 
-/* palco: a moldura lateral troca de lugar com a do centro */
-let trocando=false;
-function trocar(btn){
-  const mid=document.querySelector('.stage .f1'); if(trocando||btn===mid) return;
-  const pos=['f2','f3'].find(c=>btn.classList.contains(c));
-  const swap=()=>{btn.classList.replace(pos,'f1'); mid.classList.replace('f1',pos);
-    btn.setAttribute('aria-label',btn.querySelector('img').alt+' em destaque');
-    mid.setAttribute('aria-label','Trazer para o centro: '+mid.querySelector('img').alt); mid.dataset.hold=1;};
-  if(!window.Flip||reduce){swap(); return;}
-  trocando=true; const st=Flip.getState('.stage .fr'); swap();
-  Flip.from(st,{duration:1,ease:'expo.inOut',zIndex:5,onComplete:()=>trocando=false});
-  gsap.fromTo(btn.querySelector('img'),{scale:1.15},{scale:1,duration:1.2,ease:'expo.out'});
-}
-document.querySelectorAll('.stage .fr').forEach(b=>{
-  b.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches&&!b.dataset.hold) trocar(b);});
-  b.addEventListener('mouseleave',()=>delete b.dataset.hold);
-  b.addEventListener('click',()=>{delete b.dataset.hold; trocar(b);});
-});
-
 filtrar();
 const intro=$('intro');
-const liberar=()=>{intro.remove(); document.body.classList.remove('lock');};
+const liberar=()=>{if(intro.isConnected) intro.remove(); document.body.classList.remove('lock');};
 
-/* ===== ANIMAÇÕES (GSAP) ===== */
+/* ===== CARROSSEL 3D DOS DESTAQUES ===== */
+const DEST = ['09','16','04','07','11','17','05','03'].map(f=>PECAS.findIndex(p=>p.f===f)).filter(i=>i>=0);
+const N = DEST.length, car=$('car'), c3d=$('car3d');
+c3d.innerHTML = DEST.map((pi,k)=>{const p=PECAS[pi]; return `<button class="sl" type="button" data-k="${k}" tabindex="-1" aria-label="${p.nome}"><span class="fr"><img src="assets/web/${p.f}.jpg" alt="" ${k<3?'fetchpriority="high"':'loading="lazy"'} decoding="async" draggable="false"></span><span class="sh"></span><span class="rf" aria-hidden="true"><img src="assets/web/${p.f}.jpg" alt="" loading="lazy" draggable="false"></span></button>`;}).join('');
+$('pips').innerHTML = DEST.map((pi,k)=>`<button type="button" data-k="${k}" aria-label="Destaque ${k+1}: ${PECAS[pi].nome}"></button>`).join('');
+const slides=[...c3d.children], pips=[...$('pips').children];
+let pos=0, alvoC=0, sw=300, ativo=-1, toque=null, ultimoToque=0, sobre=false, visivel=true;
+const wrapD=d=>{d=((d%N)+N)%N; return d>N/2?d-N:d;};
+const medir=()=>{sw=slides[0].offsetWidth||300;};
+function pintar(){
+  const m=innerWidth<700;
+  for(let i=0;i<N;i++){
+    const el=slides[i], d=wrapD(i-pos), a=Math.abs(d), s=Math.sign(d);
+    const x=s*(Math.min(a,1)*sw*(m?.74:.8)+Math.max(a-1,0)*sw*(m?.36:.5));
+    const z=-a*sw*(m?.6:.62), ry=-Math.max(-1.7,Math.min(1.7,d))*(m?24:30);
+    const op=a>2.55?Math.max(0,1-(a-2.55)*2.2):1;
+    el.style.transform=`translate3d(${x.toFixed(1)}px,0,${z.toFixed(1)}px) rotateY(${ry.toFixed(2)}deg)`;
+    el.style.opacity=op.toFixed(3); el.style.visibility=op<=0?'hidden':'visible';
+    el.style.setProperty('--o',Math.min(a*.34,.78).toFixed(3));
+  }
+}
+function info(k){
+  if(k===ativo) return; ativo=k; const p=PECAS[DEST[k]];
+  slides.forEach((el,i)=>{el.classList.toggle('on',i===k); el.setAttribute('aria-current',i===k);});
+  pips.forEach((b,i)=>b.setAttribute('aria-current',i===k));
+  $('iK').textContent=`Destaque ${String(k+1).padStart(2,'0')} / ${String(N).padStart(2,'0')}`;
+  $('iNome').textContent=p.nome;
+  $('iMeta').textContent=`Contas ${CORES[p.cor].nome} · Pingente ${PING[p.ping].nome} · cód. ${cod(p)}`;
+  $('iWa').href=waPeca(p); $('iWa').setAttribute('aria-label',`Comprar ${p.nome} no WhatsApp`);
+  if(window.gsap&&!reduce) gsap.fromTo('.info-t > *',{y:12,opacity:0,filter:'blur(6px)'},{y:0,opacity:1,filter:'blur(0px)',duration:.7,stagger:.06,ease:'power3.out',overwrite:true});
+}
+const idx=()=>((Math.round(alvoC)%N)+N)%N;
+function ir(n){alvoC=Math.round(alvoC)+n; info(idx());}
+function irPara(k){alvoC+=wrapD(k-alvoC); alvoC=Math.round(alvoC); info(idx());}
+function passo(){
+  const dif=alvoC-pos;
+  if(Math.abs(dif)>.0004){pos+=dif*(toque?.45:(reduce?1:.09)); pintar();}
+  else if(pos!==alvoC){pos=alvoC; pintar();}
+}
+/* arrastar com o dedo ou o mouse */
+car.addEventListener('pointerdown',e=>{
+  if(e.button!==0) return;
+  toque={x:e.clientX,y:e.clientY,a:alvoC,moveu:false,lx:e.clientX,lt:performance.now(),v:0,sl:e.target.closest('.sl'),id:e.pointerId};
+});
+car.addEventListener('pointermove',e=>{
+  if(!toque||e.pointerId!==toque.id) return;
+  const dx=e.clientX-toque.x;
+  if(!toque.moveu){ if(Math.abs(dx)<7) return; if(Math.abs(e.clientY-toque.y)>Math.abs(dx)){toque=null; return;} toque.moveu=true; try{car.setPointerCapture(e.pointerId);}catch(_){} }
+  const t=performance.now(); toque.v=(e.clientX-toque.lx)/Math.max(1,t-toque.lt); toque.lx=e.clientX; toque.lt=t;
+  alvoC=toque.a-dx/(sw*.8); info(idx());
+});
+function soltar(e){
+  if(!toque||e.pointerId!==toque.id) return; const t=toque; toque=null; ultimoToque=Date.now();
+  if(t.moveu){ alvoC=Math.round(alvoC-Math.max(-2,Math.min(2,t.v*1.6))); info(idx()); return; }
+  if(t.sl){ const k=+t.sl.dataset.k, vis=((Math.round(pos)%N)+N)%N; if(k===idx()||k===vis){irPara(k); abrir(DEST[k]);} else irPara(k); }
+}
+car.addEventListener('pointerup',soltar); car.addEventListener('pointercancel',e=>{if(toque&&e.pointerId===toque.id){toque=null; alvoC=Math.round(alvoC); info(idx());}});
+car.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'){e.preventDefault(); ir(1); ultimoToque=Date.now();}
+  else if(e.key==='ArrowLeft'){e.preventDefault(); ir(-1); ultimoToque=Date.now();}
+  else if(e.key==='Enter'||e.key===' '){e.preventDefault(); abrir(DEST[idx()]);}
+});
+$('prev').onclick=()=>{ir(-1); ultimoToque=Date.now();};
+$('next').onclick=()=>{ir(1); ultimoToque=Date.now();};
+$('pips').onclick=e=>{const b=e.target.closest('button'); if(b){irPara(+b.dataset.k); ultimoToque=Date.now();}};
+car.addEventListener('mouseenter',()=>sobre=true); car.addEventListener('mouseleave',()=>sobre=false);
+/* passa sozinho, sem atrapalhar quem está escolhendo */
+setInterval(()=>{ if(!reduce&&visivel&&!sobre&&!toque&&!document.hidden&&!modal.open&&Date.now()-ultimoToque>7000&&!document.body.classList.contains('lock')) ir(1); },4600);
+if('IntersectionObserver' in window) new IntersectionObserver(es=>{visivel=es[0].isIntersecting;}).observe(car);
+addEventListener('resize',()=>{medir(); pintar();});
+medir(); info(0); pintar();
+if(window.gsap) gsap.ticker.add(passo); else (function laco(){passo(); requestAnimationFrame(laco);})();
+
+/* poeira dourada no feixe de luz */
+const cv=$('dust'), cx=cv.getContext&&cv.getContext('2d'); let PO=[];
+function poeiraTam(){ if(!cx) return; const w=cv.clientWidth,h=cv.clientHeight,dpr=Math.min(devicePixelRatio||1,2);
+  cv.width=w*dpr; cv.height=h*dpr; cx.setTransform(dpr,0,0,dpr,0,0);
+  PO=Array.from({length:w<700?26:54},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.4,v:Math.random()*.22+.04,f:Math.random()*6.28,s:Math.random()*.02+.006}));}
+function poeira(){
+  if(cx&&visivel&&!document.hidden){ const w=cv.clientWidth,h=cv.clientHeight; cx.clearRect(0,0,w,h);
+    for(const p of PO){ p.y-=p.v; p.f+=p.s; p.x+=Math.sin(p.f)*.15; if(p.y<-6){p.y=h+6; p.x=Math.random()*w;}
+      const cen=1-Math.min(1,Math.abs(p.x-w/2)/(w*.55)), al=(.18+.42*(.5+.5*Math.sin(p.f*2)))*(.35+.65*cen);
+      cx.fillStyle=`rgba(241,217,145,${(al*.25).toFixed(3)})`; cx.beginPath(); cx.arc(p.x,p.y,p.r*3,0,6.283); cx.fill();
+      cx.fillStyle=`rgba(255,246,220,${al.toFixed(3)})`; cx.beginPath(); cx.arc(p.x,p.y,p.r,0,6.283); cx.fill(); } }
+  requestAnimationFrame(poeira);
+}
+if(cx&&!reduce){ poeiraTam(); addEventListener('resize',poeiraTam); requestAnimationFrame(poeira); }
+
+/* cards da vitrine entram em 3D quando aparecem */
+if('IntersectionObserver' in window&&!reduce){
+  const ioC=new IntersectionObserver(es=>{ let n=0; es.forEach(e=>{ if(e.isIntersecting){ e.target.style.setProperty('--rd',(n++*.08)+'s'); e.target.classList.add('vis'); ioC.unobserve(e.target);} }); },{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('#grid .card').forEach(c=>{c.classList.add('rvl'); ioC.observe(c);});
+}
+
+/* ===== ANIMAÇÕES CINEMATOGRÁFICAS (GSAP) ===== */
 if(!window.gsap||reduce){ liberar(); }
 else{
-  gsap.registerPlugin(ScrollTrigger, SplitText, DrawSVGPlugin, Flip);
-  const fmt=(el,v)=>el.textContent=(el.dataset.pre||'')+Math.round(v).toLocaleString('pt-BR')+(el.dataset.suf||'');
-  gsap.set('.swoosh .sw',{drawSVG:'0%'});
+  try{
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.SplitText) gsap.registerPlugin(SplitText);
   gsap.set('.uline',{scaleX:0});
+  // a câmera começa longe e girando: o carrossel chega voando até o palco
+  pos=alvoC-5; pintar();
+  gsap.set('#cam',{rotateX:38,z:-900,y:90,opacity:0,transformPerspective:1500});
+  gsap.set(['.hero .hi','.halo','.spot','.dust'],{opacity:0});
+  gsap.set('.hero .hi',{y:24});
 
-  document.fonts.ready.then(()=>{
-    const split=new SplitText('#h1 .ln:not(:last-child)',{type:'chars'});
-    gsap.set('#h1',{perspective:800});
+  const comecar=()=>{
     const tl=gsap.timeline({defaults:{ease:'expo.out'}});
+    tl.from('#introCoin',{scale:.86,opacity:0,rotateY:-70,transformPerspective:800,duration:1.2,ease:'power3.out'},0)
+      .to('#intro .glint',{backgroundPosition:'-20% 0',duration:1,ease:'power2.inOut'},.5)
+      .from('#intro .wm',{opacity:0,y:14,letterSpacing:'.62em',duration:1,ease:'power3.out'},.3)
+      .to('#intro .wm',{backgroundPosition:'-10% 0',duration:1.1,ease:'power2.inOut'},.8)
+      .from('#intro .bar',{scaleX:0,duration:.9,ease:'expo.inOut'},.6)
+      .from('#intro .sub',{opacity:0,y:8,duration:.6,ease:'power3.out'},.85)
+      .to('#intro .in',{opacity:0,y:-16,duration:.5,ease:'power2.in'},1.7)
+      .to(intro,{autoAlpha:0,duration:.7,ease:'power2.inOut',onComplete:liberar},1.9)
+      // luz de estúdio acende, a poeira aparece
+      .to('.spot',{opacity:1,duration:2,ease:'power2.out'},1.9)
+      .to('.dust',{opacity:1,duration:2.5,ease:'power2.out'},2.2)
+      // voo da câmera
+      .to('#cam',{rotateX:0,z:0,y:0,opacity:1,duration:2.4,ease:'expo.out'},2)
+      .add(()=>{alvoC=Math.round(alvoC); info(idx());},2.05)
+      .to('.halo',{opacity:1,duration:1.6,ease:'power2.out'},2.8)
+      .to('.hero .hi',{opacity:1,y:0,duration:1.1,stagger:.08,ease:'power3.out'},2.6);
+    // título surge letra a letra, saindo do desfoque
+    if(window.SplitText){
+      const split=new SplitText('#h1 .ln',{type:'chars'});
+      tl.from(split.chars,{yPercent:40,opacity:0,filter:'blur(8px)',duration:1,stagger:.03,ease:'power3.out'},2.2)
+        .from('#h1 .gold',{yPercent:30,opacity:0,filter:'blur(10px)',duration:1.2,ease:'power3.out'},2.6)
+        .add(()=>{split.revert(); const l=document.querySelector('#h1 .ln'); if(l){l.classList.add('shine');}},4.2);
+    } else tl.from('#h1',{opacity:0,y:20,duration:1},2.2);
+    tl.to('#h1 .gold',{backgroundPosition:'0% 0',duration:1.4,ease:'power2.inOut'},3.4);
+  };
+  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(comecar).catch(comecar);
+  setTimeout(()=>{ if(document.body.contains(intro)){ liberar(); gsap.set(['#cam','.hero .hi','.halo','.spot','.dust'],{clearProps:'opacity,transform'}); alvoC=Math.round(alvoC);} },6500); // segurança
 
-    // 1. a moeda gira em 3D e o nome aparece
-    tl.from('#introCoin',{scale:.86,opacity:0,rotateY:-70,transformPerspective:800,duration:1.3,ease:'power3.out'},0)
-      .to('#intro .glint',{backgroundPosition:'-20% 0',duration:1.1,ease:'power2.inOut'},.6)
-      .from('#intro .wm',{opacity:0,y:14,letterSpacing:'.62em',duration:1.1,ease:'power3.out'},.35)
-      .to('#intro .wm',{backgroundPosition:'-10% 0',duration:1.2,ease:'power2.inOut'},.95)
-      .from('#intro .bar',{scaleX:0,duration:1,ease:'expo.inOut'},.7)
-      .from('#intro .sub',{opacity:0,y:8,duration:.7,ease:'power3.out'},.95)
-    // 2. a tela de entrada se dissolve devagar, sem puxar a página
-      .to('#intro .in',{opacity:0,y:-16,duration:.6,ease:'power2.in'},2)
-      .to(intro,{autoAlpha:0,duration:.8,ease:'power2.inOut',onComplete:liberar},2.25)
-    // 3. as molduras chegam com leve profundidade, o pedestal assenta
-      .from('.stage .f1',{y:50,scale:.96,opacity:0,duration:1.4,ease:'power3.out'},2.35)
-      .from('.stage .f2',{x:-40,rotateY:18,opacity:0,duration:1.4,ease:'power3.out'},2.5)
-      .from('.stage .f3',{x:40,rotateY:-18,opacity:0,duration:1.4,ease:'power3.out'},2.5)
-      .from('.ped',{y:24,opacity:0,duration:1.2,ease:'power3.out'},2.35)
-    // 4. o título surge letra por letra, saindo do desfoque
-      .from(split.chars,{yPercent:35,opacity:0,filter:'blur(6px)',duration:.9,stagger:.025,ease:'power3.out'},2.35)
-      .from('#h1 .gold',{yPercent:25,opacity:0,filter:'blur(8px)',duration:1.1,ease:'power3.out'},2.7)
-      .to('#h1 .gold',{backgroundPosition:'0% 0',duration:1.4,ease:'power2.inOut'},3.4)
-      .to('.uline',{scaleX:1,duration:1.1,ease:'expo.inOut'},2.9)
-      .from('.hero .hi',{opacity:0,y:20,duration:1,stagger:.1,ease:'power3.out'},2.9)
-      .to('.swoosh .sw',{drawSVG:'100%',duration:2.2,stagger:.15,ease:'power2.inOut'},2.5)
-      .from('.badge',{opacity:0,y:20,duration:1,stagger:.18,ease:'power3.out'},3.2)
-    // 5. as letras voltam a ser texto comum e o brilho dourado passa a correr por elas
-      .add(()=>{split.revert(); document.querySelectorAll('#h1 .ln:not(:last-child)').forEach((l,i)=>{l.classList.add('shine'); l.style.setProperty('--d',(i*.35)+'s');}); },4.2)
-      .add(()=>document.querySelectorAll('.stats .cnt').forEach(el=>{const o={v:0}; gsap.to(o,{v:+el.dataset.n,duration:+el.dataset.n>500?2.4:1.6,ease:'power3.out',onUpdate:()=>fmt(el,o.v)});}),3.1);
-  });
-  setTimeout(()=>{ if(document.body.contains(intro)) liberar(); },6000); // segurança
-
-  // selos flutuam devagar
-  gsap.to('.badge.b1',{y:-10,duration:3,ease:'sine.inOut',yoyo:true,repeat:-1,delay:4});
-  gsap.to('.badge.b2',{y:10,duration:3.4,ease:'sine.inOut',yoyo:true,repeat:-1,delay:4});
-  // brilho correndo no dourado dos títulos
+  // brilho correndo no dourado dos títulos e faixa contínua
   gsap.to('.gold:not(#h1 .gold)',{backgroundPosition:'0% 0',duration:2.2,ease:'power2.inOut',repeat:-1,repeatDelay:4});
   gsap.to('#h1 .gold',{backgroundPosition:'0% 0',duration:2.2,ease:'power2.inOut',repeat:-1,repeatDelay:4,delay:6});
-  // faixa contínua
   gsap.to('#strip',{xPercent:-50,duration:34,ease:'none',repeat:-1});
+
+  // ao descer, o palco inclina e recua como um movimento de câmera
+  gsap.to('.car',{rotateX:16,scale:.9,yPercent:-6,opacity:.35,transformPerspective:1400,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:.6}});
+  gsap.to('.hero .kick,#h1',{yPercent:-60,opacity:0,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'55% top',scrub:.6}});
 
   const mm=gsap.matchMedia();
   mm.add('(min-width: 961px) and (hover: hover)',()=>{
-    // palco inclina em 3D seguindo o mouse
-    const st=$('stage');
-    const mv=e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-      gsap.to(st,{rotateY:x*8,rotateX:-y*6,duration:1,ease:'power3.out'});
-      gsap.to('.badge.b1',{x:x*-18,duration:1}); gsap.to('.badge.b2',{x:x*18,duration:1});};
-    const out=()=>gsap.to(st,{rotateY:0,rotateX:0,duration:1.2,ease:'power3.out'});
-    st.addEventListener('mousemove',mv); st.addEventListener('mouseleave',out);
-    // profundidade ao rolar
-    gsap.to('.stage .f2',{yPercent:-10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-    gsap.to('.stage .f3',{yPercent:-16,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    // o carrossel acompanha o mouse em 3D
+    const hero=document.querySelector('.hero');
+    const mv=e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+      gsap.to('#car3d',{rotateY:x*10,rotateX:-y*6,duration:1.2,ease:'power3.out',overwrite:'auto'});
+      gsap.to('.spot',{x:x*40,duration:1.6,ease:'power3.out',overwrite:'auto'});};
+    const out=()=>gsap.to('#car3d',{rotateY:0,rotateX:0,duration:1.4,ease:'power3.out'});
+    hero.addEventListener('mousemove',mv); hero.addEventListener('mouseleave',out);
     gsap.to('.photo-duo .b',{yPercent:-12,ease:'none',scrollTrigger:{trigger:'.sobre',start:'top bottom',end:'bottom top',scrub:true}});
-    return()=>{st.removeEventListener('mousemove',mv); st.removeEventListener('mouseleave',out);};
+    return()=>{hero.removeEventListener('mousemove',mv); hero.removeEventListener('mouseleave',out);};
   });
 
-  // revelações ao rolar: os títulos e as molduras entram com um leve giro 3D
+  // revelações ao rolar nas seções de informação
   gsap.utils.toArray('.rv').forEach(el=>gsap.from(el,{opacity:0,y:40,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}}));
   gsap.utils.toArray('.shead .uline').forEach(el=>gsap.to(el,{scaleX:1,duration:1.2,ease:'expo.inOut',scrollTrigger:{trigger:el,start:'top 92%',once:true}}));
   gsap.from('.photo-duo .ring',{opacity:0,rotateY:25,z:-200,y:60,transformPerspective:1000,duration:1.4,stagger:.2,ease:'expo.out',scrollTrigger:{trigger:'.photo-duo',start:'top 82%',once:true}});
+  gsap.from('.clr',{opacity:0,y:70,rotateX:-20,transformPerspective:1000,transformOrigin:'50% 0',duration:1.2,stagger:.1,ease:'expo.out',scrollTrigger:{trigger:'.clrs',start:'top 85%',once:true}});
   gsap.from('.cta svg.lg',{rotateY:-360,scale:.5,opacity:0,duration:1.6,ease:'expo.out',transformPerspective:700,scrollTrigger:{trigger:'.cta',start:'top 78%',once:true}});
+  }catch(err){ console.warn(err); liberar(); gsap.set(['#cam','.hero .hi','.halo','.spot','.dust','#h1','.car'],{clearProps:'all'}); alvoC=Math.round(alvoC); }
 }
 </script>
 </body>
